@@ -1,0 +1,5 @@
+student_id,flagged,meaningful_lines,comment_ratio,complexity,reasons
+alice,True,16,0.05,3,Near-duplicate of another submission: carol (82%).
+bob,True,8,0.09,1,"Contains placeholder/incomplete markers: TODO, this.; Very similar to the starter template (100% match) — little appears to have been added.; Very low code complexity (1.0 avg) for the amount of code written — may indicate trivial/linear logic where branching or loops were expected."
+carol,True,13,0.06,3,"Near-duplicate of another submission: alice (82%), dave (70%)."
+dave,True,11,0.0,3,Near-duplicate of another submission: carol (70%).

@@ -1,0 +1,20 @@
+Assignment: Flatten a Nested List (Recursion Practice)
+
+Write a function `flatten(lst)` that takes a nested list (a list that may
+contain other lists, to any depth) and returns a single flat list
+containing all the non-list elements, in order.
+
+Example:
+    flatten([1, [2, 3, [4, 5]], 6])  ->  [1, 2, 3, 4, 5, 6]
+
+Requirements:
+- You must implement this using RECURSION. Do not use a flatten-like
+  built-in function, and avoid pure iterative/stack-based approaches —
+  the point of this assignment is to practice recursive thinking.
+- Handle the edge cases: empty list, list with no nested lists, and
+  lists nested several levels deep.
+- Include at least one test call demonstrating your function works.
+
+This is a foundational exercise for the upcoming unit on recursive data
+structures (trees, JSON parsing), so understanding *why* recursion works
+here matters more than just getting the right output.
